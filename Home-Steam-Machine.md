@@ -32,7 +32,8 @@ We used Raspberry Pi OS Bullseye Lite image as a base. The process to install th
 
 [Raspberry Pi OS Bullseye](https://raspberrytips.com/install-raspbian-raspberry-pi/)
 
-This tutorial installs a base OS on the microSD that will allows us to boot our device.
+It is important to only install the **LITE** version of the Bullseye OS, as this version does not have a UI which allows us to save processing power not using a base OS UI.
+Follow the tutorial above to install a LITE base OS on the microSD that will allows us to boot our device.
 
 ## Hardware Setup
 
