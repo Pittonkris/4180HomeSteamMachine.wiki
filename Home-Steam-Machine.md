@@ -26,7 +26,7 @@ Below is a step by step outline of the process we followed in order to recreate 
 5. Micro HDMI to HDMI Adapter + HDMI Chord
 6. Monitor/TV HDMI compatible
 
-## Set Up Hardware
+## Hardware Setup
 
 1. Plug in MicroSD card to Pi
 2. Plug in Mouse, Keyboard, and MicroHDMI adapter
@@ -34,9 +34,10 @@ Below is a step by step outline of the process we followed in order to recreate 
 3. Plug HDMI side of the adapter into an HDMI Chord
 4. Plug HDMI into Monitor/TV of your choice
 > NOTE if you are trying to run a 4k device, that a Pi4 can struggle with graphics of that size and that you may need to downsize image quality and/or use a DisplayPort adapter to reach certain resolutions. This project is not meant for 4k devices
-
-5. Power on the Pi
+5. Connect type power adapter to Power on the Pi
 
 ## Software Setup
+
+### 
 
 ### Connect Bluetooth controller (Xbox One)
