@@ -4,7 +4,7 @@ Welcome to the 4180HomeSteamMachine wiki! This will serve as our team webpage fo
 
 This is the brain child of **Donald Lawrence, Kristopher Harris Pitton, and Jacob Clayton**. 
 
-Purpose:
+## Purpose:
 
 The purpose of this project is to create an at home, opensource game console. We wanted to satisfy three key points:
 1. Connecting one or more blue tooth controller
