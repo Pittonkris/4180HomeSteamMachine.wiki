@@ -71,21 +71,28 @@ We installed Matchbox. Matchbox is an Open Source base environment for the X Win
 
 1. In terminal type
 
-`sudo apt install xorg matchbox git joystick libusb-1.0-0-dev cabextract`
+`sudo apt install xorg matchbox git joystick libusb-1.0-0-dev cabextract python3-pip`
 
 This will install matchbox and required dependencies to also help us setup the Bluetooth controller.
 
-2. Clone our [Home Steam Machine](https://github.com/Pittonkris/4180HomeSteamMachine.git) repository to a home folder
+We also installed Kivy which is an open source Python library for rapid development of applications
+that make use of innovative user interfaces.
+
+2. Also Enter
+
+`pip3 install kivy`
+
+3. Clone our [Home Steam Machine](https://github.com/Pittonkris/4180HomeSteamMachine.git) repository to a home folder
 
 `cd ~`
 
 `git clone https://github.com/Pittonkris/4180HomeSteamMachine.git`
 
-3. Open BashRC file 
+4. Open BashRC file 
 
 `nano ~/.bashrc`
 
-4. Enter the following line the at bottom of the file
+5. Enter the following line the at bottom of the file
 
 `xinit /home/pi/4180HomeSteamMachine/boot -- vt$(fgconsole)`
 
