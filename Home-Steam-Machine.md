@@ -31,4 +31,5 @@ Below is a step by step outline of the process we followed in order to recreate 
 
 3. Plug HDMI side of the adapter into an HDMI Chord
 4. Plug HDMI into Monitor/TV of your choice
-NOTE if you are to run a 4k device, that a Pi4 can struggle with graphics of that size and that you may need to downsize image quality and/or use a DisplayPort adapter to reach certain resolutions. This project is not meant for 4k devices
+
+NOTE if you are trying to run a 4k device, that a Pi4 can struggle with graphics of that size and that you may need to downsize image quality and/or use a DisplayPort adapter to reach certain resolutions. This project is not meant for 4k devices
