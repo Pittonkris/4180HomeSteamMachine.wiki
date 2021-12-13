@@ -93,7 +93,7 @@ This will install matchbox and required dependencies to also help us setup the B
 
 The line above in the bashrc file is what starts up the graphics and runs our bootup script that starts our menu.
 
-### Connect Bluetooth controller (Xbox One)
+## Connect Bluetooth controller (Xbox One)
 
 Connecting the Bluetooth controller was a little challenging. We followed the tutorial below.
 
