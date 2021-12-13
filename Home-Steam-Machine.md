@@ -63,7 +63,7 @@ We used the raspi-config tool, avaible by default on Rasberry Pi OS lite:
 3. Type your SSID and your password.
 
 4. Exit the tool. After a few seconds, your Pi is now connected to the wireless network you chose.
-> NOTE if you are trying to connect to Georgia Tech Wifi (good luck) there are several ways, we recommend just using GTOther. You will need to google and find OIT's website for instructions. We do not recommend GTOther as the bandwidth is too low, and results in lots of lag time and headaches. Use a personal network.
+> NOTE if you are trying to connect to Georgia Tech Wifi (good luck) there are several ways, just use GTOther if you HAVE to. You will need to google and find OIT's website for instructions. We do NOT recommend GTOther as the bandwidth is too low, and results in lots of lag time and headaches. Use a personal network.
 
 ## Xorg and Matchbox
 
