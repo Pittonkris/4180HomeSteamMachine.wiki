@@ -1,4 +1,4 @@
-![](file:///C:/Users/Kristopher/Downloads/266139678_237518701787829_2494301791583346794_n.jpg)# **INTRODUCTION**
+![](file:///C:/Users/Kristopher/Downloads/266139678_237518701787829_2494301791583346794_n.jpg) # **INTRODUCTION**
 
 Welcome to the 4180HomeSteamMachine wiki! This will serve as our team webpage for the final project for ECE 4180.
 
