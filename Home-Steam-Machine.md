@@ -89,8 +89,6 @@ This will install matchbox and required dependencies to also help us setup the B
 
 `xinit /home/pi/4180HomeSteamMachine/boot -- vt$(fgconsole)`
 
-
-
-### 
+![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/thumbnail_PastedGraphic-1.png)
 
 ### Connect Bluetooth controller (Xbox One)
