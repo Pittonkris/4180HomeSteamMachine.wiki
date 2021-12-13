@@ -91,4 +91,12 @@ This will install matchbox and required dependencies to also help us setup the B
 
 ![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/thumbnail_PastedGraphic-1.png)
 
+The line above in the bashrc file is what starts up the graphics and runs our bootup script that starts our menu.
+
 ### Connect Bluetooth controller (Xbox One)
+
+Connecting the Bluetooth controller was a little challenging. We followed the tutorial below.
+
+[Xbox One Bluetooth Controller Setup](https://pimylifeup.com/xbox-controllers-raspberry-pi/)
+
+Instead of using xboxdrv like the article suggests, which we couldn't get to work with our controller, we decided to use [XOW](https://github.com/medusalix/xow) instead. Follow the instructions in the [README File](https://github.com/medusalix/xow/blob/master/README.md) to compile the driver and get it to launch at startup.
