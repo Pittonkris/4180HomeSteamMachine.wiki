@@ -49,6 +49,22 @@ The LITE base OS on the microSD that will allows us to boot our device.
 > NOTE if you are trying to run a 4k device, that a Pi4 can struggle with graphics of that size and that you may need to downsize image quality and/or use a DisplayPort adapter to reach certain resolutions. This project is not meant for 4k devices
 5. Connect type power adapter to Power on the Pi
 
+## Connect to the Internet
+
+Now that we have our device booted into the LITE terminal we will need to connect our device to the internet. 
+We used the raspi-config tool, avaible by default on Rasberry Pi OS lite:
+
+1. Start raspi-config with 
+
+`sudo raspi-config`
+
+2. Go into Network Options > Wi-Fi.
+
+3. Type your SSID and your password.
+
+4. Exit the tool. After a few seconds, your Pi is now connected to the wireless network you chose.
+> NOTE if you are trying to connect to Georgia Tech Wifi (good luck) there are several ways, we recommend just using GTOther. You will need to google and find OIT's website for instructions. We do not recommend GTOther as the bandwidth is too low, and results in lots of lag time and headaches. Use a personal network.
+
 ## Xorg and Matchbox
 
 We installed both Xorg and Matchbox. Xorg is required to display graphics in Linux, and Matchbox is an Open Source base environment for the X Window System running on non-desktop embedded platforms such as handhelds, set-top boxes, kiosks and anything else for which screen space, input mechanisms or system resources are limited. This is very handy in trying to create a low system resource gaming system.
