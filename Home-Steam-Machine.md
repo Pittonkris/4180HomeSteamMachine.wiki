@@ -32,7 +32,7 @@ We used Raspberry Pi OS Bullseye Lite image as a base. The process to install th
 
 [Raspberry Pi OS Bullseye](https://raspberrytips.com/install-raspbian-raspberry-pi/)
 
-
+This tutorial installs a base OS on the microSD that will allows us to boot our device.
 
 ## Hardware Setup
 
