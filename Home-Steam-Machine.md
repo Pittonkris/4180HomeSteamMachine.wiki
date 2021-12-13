@@ -35,4 +35,6 @@ Below is a step by step outline of the process we followed in order to recreate 
 
 5. Power on the Pi
 
+## Software Setup
 
+### Connect Bluetooth controller (Xbox One)
