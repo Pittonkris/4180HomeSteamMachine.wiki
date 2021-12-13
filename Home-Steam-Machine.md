@@ -1,3 +1,4 @@
+**INTRODUCTION**
 Welcome to the 4180HomeSteamMachine wiki! This will serve as our team webpage for the final project for ECE 4180.
 
 This is the brain child of **Donald Lawrence, Kristopher Harris Pitton, and Jacob Clayton**. 
