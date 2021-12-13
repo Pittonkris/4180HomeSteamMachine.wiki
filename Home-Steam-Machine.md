@@ -26,6 +26,14 @@ Below is a step by step outline of the process we followed in order to recreate 
 5. Micro HDMI to HDMI Adapter + HDMI Chord
 6. Monitor/TV HDMI compatible
 
+## Operating System Setup
+
+We used Raspberry Pi OS Bullseye Lite image as a base. The process to install this OS is outline in the tutorial linked below
+
+[Raspberry Pi OS Bullseye](https://raspberrytips.com/install-raspbian-raspberry-pi/)
+
+
+
 ## Hardware Setup
 
 1. Plug in MicroSD card to Pi
