@@ -17,7 +17,7 @@ Below is a step by step outline of the process we followed in order to recreate 
 
 # TUTORIAL 
 
-## What we used
+## What We Used
 
 1. Raspberry Pi 4 + Type C power adapter 
 2. Xbox 1 Controller (Gears of War 4 Edition - not important lol )
@@ -49,7 +49,7 @@ The LITE base OS on the microSD will allows us to boot our device.
 > NOTE if you are trying to run a 4k device, that a Pi4 can struggle with graphics of that size and that you may need to downsize image quality and/or use a DisplayPort adapter to reach certain resolutions. This project is not meant for 4k devices
 5. Connect type power adapter to Power on the Pi
 
-## Connect to the Internet
+## Connect To The Internet
 
 Now that we have our device booted into the LITE terminal we will need to connect our device to the internet. 
 We used the raspi-config tool, avaible by default on Rasberry Pi OS lite:
