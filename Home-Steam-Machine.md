@@ -35,6 +35,7 @@ We used Raspberry Pi OS Bullseye Lite image as a base. The process to install th
 It is important to only install the **LITE** version of the Bullseye OS, as this version does not have a UI which allows us to save processing power not using a base OS UI.
 Follow the tutorial above and after the Raspberry Pi imager is downloaded and running make sure to select the LITE OS as shown below. 
 
+![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/Lite%20OS%20dropdown.png)
 
 The LITE base OS on the microSD that will allows us to boot our device.
 
@@ -48,7 +49,9 @@ The LITE base OS on the microSD that will allows us to boot our device.
 > NOTE if you are trying to run a 4k device, that a Pi4 can struggle with graphics of that size and that you may need to downsize image quality and/or use a DisplayPort adapter to reach certain resolutions. This project is not meant for 4k devices
 5. Connect type power adapter to Power on the Pi
 
-## Software Setup
+## Xorg and Matchbox
+
+We installed both Xorg and Matchbox.
 
 ### 
 
