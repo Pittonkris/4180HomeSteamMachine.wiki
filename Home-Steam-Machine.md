@@ -12,3 +12,5 @@ The purpose of this project is to create an at home, opensource game console. We
 3. Streaming games from another more powerful device
 
 Below is a step by step outline of the process we followed in order to recreate our project
+
+# ## STEPS
