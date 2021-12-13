@@ -28,7 +28,7 @@ Below is a step by step outline of the process we followed in order to recreate 
 
 1. Plug in MicroSD card to Pi
 2. Plug in Mouse, Keyboard, and MicroHDMI adapter
-
+![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/266139678_237518701787829_2494301791583346794_n.jpg)
 3. Plug HDMI side of the adapter into an HDMI Chord
 4. Plug HDMI into Monitor/TV of your choice
 
