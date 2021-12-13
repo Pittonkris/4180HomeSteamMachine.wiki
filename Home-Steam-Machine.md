@@ -65,7 +65,7 @@ We used the raspi-config tool, avaible by default on Rasberry Pi OS lite:
 4. Exit the tool. After a few seconds, your Pi is now connected to the wireless network you chose.
 > NOTE if you are trying to connect to Georgia Tech Wifi (good luck) there are several ways, just use GTOther if you HAVE to. You will need to google and find OIT's website for instructions. We do NOT recommend GTOther as the bandwidth is too low, and results in lots of lag time and headaches. Use a personal network.
 
-## Matchbox
+## Software Setup
 
 We installed Matchbox. Matchbox is an Open Source base environment for the X Window System running on non-desktop embedded platforms such as handhelds, set-top boxes, kiosks and anything else for which screen space, input mechanisms or system resources are limited. This is very handy in trying to create a low system resource gaming system. The command below also installs required dependencies to also help us setup the Bluetooth controller.
 
@@ -81,9 +81,11 @@ This will install matchbox and required dependencies to also help us setup the B
 
 `git clone https://github.com/Pittonkris/4180HomeSteamMachine.git`
 
-3. Open BashRC file and enter a line into the file
+3. Open BashRC file 
 
+`nano ~/.bashrc`
 
+4. Enter the following line the at bottom of the file
 
 ### 
 
