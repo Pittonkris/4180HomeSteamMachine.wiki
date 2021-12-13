@@ -37,7 +37,7 @@ Follow the tutorial above and after the Raspberry Pi imager is downloaded and ru
 
 ![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/Lite%20OS%20dropdown.png)
 
-The LITE base OS on the microSD that will allows us to boot our device.
+The LITE base OS on the microSD will allows us to boot our device.
 
 ## Hardware Setup
 
