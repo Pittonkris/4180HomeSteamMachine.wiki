@@ -51,7 +51,13 @@ The LITE base OS on the microSD that will allows us to boot our device.
 
 ## Xorg and Matchbox
 
-We installed both Xorg and Matchbox.
+We installed both Xorg and Matchbox. Xorg is required to display graphics in Linux, and Matchbox is an Open Source base environment for the X Window System running on non-desktop embedded platforms such as handhelds, set-top boxes, kiosks and anything else for which screen space, input mechanisms or system resources are limited. This is very handy in trying to create a low system resource gaming system.
+
+1. In terminal type
+
+`sudo apt install matchbox`
+
+This will install both matchbox and Xorg
 
 ### 
 
