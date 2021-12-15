@@ -71,7 +71,7 @@ We installed Matchbox. Matchbox is an Open Source base environment for the X Win
 
 1. In terminal type
 
-`sudo apt install xorg matchbox git joystick libusb-1.0-0-dev cabextract python3-pip`
+`sudo apt install xorg matchbox git joystick libusb-1.0-0-dev cabextract python3-pip pygame`
 
 This will install matchbox and required dependencies to also help us setup the Bluetooth controller.
 
@@ -111,5 +111,8 @@ Instead of using xboxdrv like the article suggests, we decided to use [XOW](http
 # FUNCTIONALITY
 
 The copied repository that is set up above contains several scripts that complete the experience of this Home Steam Machine.
+
+## Menu
+The menu reads from the apps/ folder in your home directory. It executes a run.sh script when an item is selected, making it so you can run either an external application or your own game.
 
 
