@@ -119,3 +119,16 @@ The menu reads from the apps/ folder in your home directory. It executes a run.s
 
 The boot script that is executed at startup by .bashrc starts up the X server and disables unwanted functionality like sleep.
 
+## DODGEDOG
+
+![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/opening.png)
+
+DODGEDOG is a game created by our group for this project. It is featured in our repository and is a fun proof on concept of the types of games this device can handle.
+
+DODGEDOG features Buzz as our main character, and depicts his eternal struggle with the dreaded U(sic)GA Bulldog. The point of the game is to didge the dog. And in failing to do so you will lose the game. 
+
+![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/game_over.png)
+
+## Steam Link
+
+Another important aspect of our device is integrating the use of steam link into our system to allow us to stream games from connected steam devices. This requires the install of steam, and steam link for two devices on the same network, and allows one device to stream a running game from generally a more powerful computer. This opens the door to a huge number of games that are always fun to play on PC but were difficult in the past to experience on a TV or in another room away from a desktop.
