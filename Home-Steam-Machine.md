@@ -129,6 +129,10 @@ DODGEDOG features Buzz as our main character, and depicts his eternal struggle w
 
 ![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/game_over.png)
 
+DODGEDOG Also has a two player feature where in two different buzz characters battle to avoid collision with the evil dawgs.
+
+![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/Screen%20Shot%202021-12-15%20at%201.10.54%20PM.png)
+
 ## Steam Link
 
 Another important aspect of our device is integrating the use of steam link into our system to allow us to stream games from connected steam devices. This requires the install of steam, and steam link for two devices on the same network, and allows one device to stream a running game from generally a more powerful computer. This opens the door to a huge number of games that are always fun to play on PC but were difficult in the past to experience on a TV or in another room away from a desktop.
