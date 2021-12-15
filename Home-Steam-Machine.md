@@ -140,3 +140,18 @@ Another important aspect of our device is integrating the use of steam link into
 ![](https://preview.redd.it/dy3qr024bms41.jpg?width=3718&format=pjpg&auto=webp&s=83f4c93a1ba1a729b18605d1b0f3fa74e9dcb700)
 
 > NOTE this image is posted by reddit user ABT619 
+
+# FUTURE WORK
+
+In conclusion we completed what we set out to do and wrapped it in one small device.
+ 
+We can connect Bluetooth controllers, play our own written games, and we can stream games from Steam Link compatible devices.
+
+Future Work:
+* Testing more advanced games to see the Pi4’s full potential
+* Integrating other game streaming services (Nvidia Shield, PlayStation Now)
+* Adding smart TV functionality (Apps, Better UI, Video/Movie Streaming Services)
+* Finding/making a case
+* Creating mount for display devices to create a clean and simplistic look. 
+
+There is plenty of room for improvement, but we are satisfied with our project. We really enjoyed being able to explore this area of interest and create a device that we can use for our personal enjoyment.
