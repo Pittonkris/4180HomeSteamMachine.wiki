@@ -1,4 +1,4 @@
-![](file:///C:/Users/Kristopher/Downloads/266139678_237518701787829_2494301791583346794_n.jpg) 
+![](https://github.com/Pittonkris/4180HomeSteamMachine/blob/master/images/IMG_0476.JPEG) 
 
 # **INTRODUCTION**
 
