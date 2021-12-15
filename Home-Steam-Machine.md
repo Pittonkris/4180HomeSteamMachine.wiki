@@ -108,4 +108,8 @@ Connecting the Bluetooth controller was a little challenging. We followed the tu
 
 Instead of using xboxdrv like the article suggests, we decided to use [XOW](https://github.com/medusalix/xow) instead. Follow the instructions in the [README File](https://github.com/medusalix/xow/blob/master/README.md) to compile the driver and get it to launch at startup.
 
+# FUNCTIONALITY
+
+The copied repository that is set up above contains several scripts that complete the experience of this Home Steam Machine.
+
 
