@@ -112,10 +112,10 @@ Instead of using xboxdrv like the article suggests, we decided to use [XOW](http
 
 The copied repository that is set up above contains several scripts that complete the experience of this Home Steam Machine.
 
-## Menu
+### Menu
 The menu reads from the apps/ folder in your home directory. It executes a run.sh script when an item is selected, making it so you can run either an external application or your own game.
 
-## Boot script
+### Boot script
 
-The boot script that is executed at startup by .bashrc starts up the X server and disables things like sleep.
+The boot script that is executed at startup by .bashrc starts up the X server and disables unwanted functionality like sleep.
 
