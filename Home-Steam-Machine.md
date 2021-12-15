@@ -9,7 +9,7 @@ This is the brain child of **Donald Lawrence, Kristopher Harris Pitton, and Jaco
 ## Purpose:
 
 The purpose of this project is to create an at home, opensource game console. We wanted to satisfy three key points:
-1. Connecting one or more blue tooth controller
+1. Connecting one or more bluetooth controller
 2. Creating our own locally run game
 3. Streaming games from another more powerful device
 
