@@ -132,3 +132,7 @@ DODGEDOG features Buzz as our main character, and depicts his eternal struggle w
 ## Steam Link
 
 Another important aspect of our device is integrating the use of steam link into our system to allow us to stream games from connected steam devices. This requires the install of steam, and steam link for two devices on the same network, and allows one device to stream a running game from generally a more powerful computer. This opens the door to a huge number of games that are always fun to play on PC but were difficult in the past to experience on a TV or in another room away from a desktop.
+
+![](https://preview.redd.it/dy3qr024bms41.jpg?width=3718&format=pjpg&auto=webp&s=83f4c93a1ba1a729b18605d1b0f3fa74e9dcb700)
+
+> NOTE this image is posted by reddit user ABT619 
