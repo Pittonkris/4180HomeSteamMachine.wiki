@@ -71,7 +71,7 @@ We installed Matchbox. Matchbox is an Open Source base environment for the X Win
 
 1. In terminal type
 
-`sudo apt install xorg matchbox git joystick libusb-1.0-0-dev cabextract python3-pip pygame steamlink`
+`sudo apt install xorg matchbox git joystick libusb-1.0-0-dev cabextract python3-pip pygame steamlink supertux`
 
 This will install matchbox and required dependencies to also help us setup the Bluetooth controller.
 
